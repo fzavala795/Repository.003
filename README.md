@@ -1,7 +1,7 @@
 # Repository.003
 Sample Power BI Dashboard
 ## About the Project
-Sample Power BI dashboard created from the Power BI sample data
+Sample Power BI dashboard created from the Power BI sample data, once the data was added to the model many of the calculations were done using DAX
 ## Key Features
 The dashboard tracks key revenue metrics and variance comparisons on a QoQ and YTD trend.
 
