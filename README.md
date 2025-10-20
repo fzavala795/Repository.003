@@ -19,5 +19,5 @@ All tabs present the data by Product and Region and can be sliced by Segments.
 ## Qtr and YTD Graphs
 ![Screensho(495)](https://github.com/fzavala795/Repository.003/blob/main/Screenshot%20Tab2.jpg)
 
-##QTR and YTD Trends
+## QTR and YTD Trends
 ![Screensho(495)](https://github.com/fzavala795/Repository.003/blob/main/Screenshot%20Tab3.jpg)
