@@ -1,4 +1,4 @@
-# Repository.003
+# Segment Analysis
 Sample Power BI Dashboard
 ## About the Project
 Sample Power BI dashboard created from the Power BI sample data, once the data was added to the model many of the calculations were done using DAX
